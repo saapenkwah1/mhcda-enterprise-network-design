@@ -57,8 +57,6 @@ A total of 24 VLANs were created and verified on the core switch.
 
 **Verification:** `show vlan brief` confirmed that all 24 planned VLANs were active.
 
-Note: VLAN names above reflect the observed switch output. VLAN 70 and VLAN 80 have minor naming inconsistencies with the addressing plan; these can be standardized in a subsequent configuration cleanup.
-
 ## 3. Inter-VLAN Routing and SVI Configuration
 
 The Catalyst 3560 operates as the Layer 3 gateway for the departmental and network-management VLANs.
